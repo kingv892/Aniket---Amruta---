@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#241407">
+<title>Aniket & Amruta | Wedding Invitation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+:root{--gold:#d7b56d;--gold2:#f4dfaa;--ink:#241407;--cream:#fff8e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#1d1008;color:var(--cream);font-family:'Noto Sans Devanagari',sans-serif}
+.page{max-width:900px;margin:auto;overflow:hidden;background:radial-gradient(ellipse at top,#60401d 0,#281709 48%,#160c06 100%);min-height:100vh}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;position:relative;isolation:isolate}
+.hero:before,.hero:after{content:"";position:absolute;inset:18px;border:1px solid #cba75b88;border-radius:48% 48% 8px 8px;pointer-events:none}
+.hero:after{inset:27px;border:1px solid #cba75b44}
+.ornament{font-size:35px;color:var(--gold2);letter-spacing:12px;margin-bottom:18px}
+.kicker{letter-spacing:4px;color:var(--gold2);font-size:12px}
+h1{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(42px,10vw,82px);line-height:1.03;margin:22px 0;color:var(--gold2);text-shadow:0 3px 22px #0008}
+.amp{font-family:Georgia,serif;font-style:italic;color:#fff0c7;font-size:.68em}
+.names-mr{font-size:19px;line-height:1.8;color:#f7e7c5}
+.date{margin:28px auto 10px;padding:14px 24px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);display:inline-block;color:var(--gold2);letter-spacing:2px}
+button,.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#f2d99c,#b68b43);color:#2a1809;padding:13px 20px;border-radius:999px;font:600 15px 'Noto Sans Devanagari',sans-serif;text-decoration:none;display:inline-block;cursor:pointer;box-shadow:0 7px 25px #0005}
+.open-btn{margin-top:25px;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px #d7b56d12,0 7px 25px #0005}}
+#inside{display:none}.opened #inside{display:block}.opened .hero{min-height:72svh}
+.section{padding:55px 22px;text-align:center;border-top:1px solid #cba75b44}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px}
+h2{font-family:'DM Serif Display',serif;font-size:34px;font-weight:400;color:var(--gold2);margin:12px 0 22px}
+p{line-height:1.9;color:#f3e7d0}.card{max-width:650px;margin:18px auto;padding:24px;border:1px solid #cba75b77;background:#fff8e908;border-radius:18px;box-shadow:0 15px 45px #0003}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;max-width:700px;margin:22px auto}
+.event{border:1px solid #cba75b77;border-radius:16px;padding:22px 14px;background:linear-gradient(145deg,#fff8e910,#00000018)}
+.event .emoji{font-size:28px}.event h3{color:var(--gold2);font-size:20px;margin:10px 0}.event small{color:#e6d2a8}
+.goldline{color:var(--gold);font-size:23px;letter-spacing:8px}
+footer{text-align:center;padding:35px 20px;color:#d8c39a;font-size:13px}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+a.map{color:var(--gold2);text-underline-offset:4px}
+.reveal{animation:rise 1.2s ease both}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><main class="page" id="page">
+<section class="hero">
+<div class="reveal">
+<div class="ornament">✦ ❧ ✦</div>
+<div class="kicker">॥ श्री गणेशाय नमः ॥</div>
+<p>With the blessings of our families</p>
+<div class="kicker">YOU ARE CORDIALLY INVITED TO CELEBRATE</div>
+<h1>Aniket<br><span class="amp">&</span><br>Amruta</h1>
+<div class="names-mr">अनिकेत गायकवाड <span style="color:#d7b56d">♥</span> अमृता माने</div>
+<div class="date">MONDAY · 14 DECEMBER 2026</div>
+<p>दोन मनांचा सुंदर प्रवास…<br>तुमच्या आशीर्वादाने अधिक खास होणार!</p>
+<button class="open-btn" onclick="openInvite()">✧ आमंत्रण उघडा ✧</button>
+</div></section>
+<div id="inside">
+<section class="section reveal"><div class="eyebrow">WITH LOVE & BLESSINGS</div><h2>सस्नेह निमंत्रण</h2>
+<div class="card"><p>आमच्या कुटुंबातील शुभमंगल सोहळ्यास आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.</p><div class="goldline">❧ ✦ ❧</div><h2 style="margin-bottom:4px">अनिकेत & अमृता</h2><p>आपली उपस्थिती हीच आमच्यासाठी अनमोल भेट आहे.</p></div></section>
+<section class="section"><div class="eyebrow">WEDDING CELEBRATIONS</div><h2>लग्नाचे कार्यक्रम</h2>
+<div class="events">
+<div class="event"><div class="emoji">🌼</div><h3>हळद समारंभ</h3><small>तारीख व वेळ लवकरच कळवू</small></div>
+<div class="event"><div class="emoji">💍</div><h3>शुभविवाह</h3><small>14 डिसेंबर 2026 · दुपारी 12:35</small></div>
+<div class="event"><div class="emoji">🎉</div><h3>रिसेप्शन</h3><small>तारीख व वेळ लवकरच कळवू</small></div>
+</div></section>
+<section class="section"><div class="eyebrow">THE WEDDING DAY</div><h2>शुभविवाह</h2>
+<div class="card"><div style="font-size:38px">💐</div><h2>14 डिसेंबर 2026</h2><p>दुपारी 12:35 वाजता</p><div class="goldline">✦</div><p><strong style="color:#f4dfaa">स्थळ</strong><br>पेण / तळ, ता. माणगांव,<br>जि. रायगड, महाराष्ट्र</p>
+<div class="actions"><button onclick="addCalendar()">＋ कॅलेंडरमध्ये तारीख सेव्ह करा</button><a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pen+Tal+Mangaon+Raigad+Maharashtra">Google Maps वर पहा ↗</a></div></div></section>
+<section class="section"><div class="eyebrow">YOUR PRESENCE MATTERS</div><h2>आपली वाट पाहत आहोत!</h2><p>आपले स्नेहांकित,<br><strong style="color:#f4dfaa">गायकवाड व माने परिवार</strong></p><div class="goldline">❧ ✦ ❧</div></section>
+<footer>Made with love ♥<br>Aniket & Amruta · Wedding 2026</footer>
+</div></main>
+<script>
+function openInvite(){document.getElementById('page').classList.add('opened');document.getElementById('inside').scrollIntoView({behavior:'smooth'});}
+function addCalendar(){
+ const start='20261214T070500Z',end='20261214T080500Z';
+ const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Aniket and Amruta//Wedding Invitation//MR','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:aniket-amruta-wedding-20261214@example.com','DTSTAMP:20261128T000000Z','DTSTART:'+start,'DTEND:'+end,'SUMMARY:Aniket & Amruta - शुभविवाह','LOCATION:पेण / तळ, ता. माणगांव, जि. रायगड, महाराष्ट्र','DESCRIPTION:अनिकेत गायकवाड आणि अमृता माने यांचा शुभविवाह.','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:उद्या अनिकेत आणि अमृता यांचा शुभविवाह आहे.','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Aniket-Amruta-Wedding.ics';a.click();URL.revokeObjectURL(url);
+}
+</script></body></html>
